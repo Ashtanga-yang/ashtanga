@@ -279,7 +279,7 @@ color: blue;
       display: flex;
 border-top: 2px solid #000;
       justify-content: space-around;
-      background-color: #fff;
+      background-color: yellow;
     }
 
     .fixed-menu a {
@@ -295,7 +295,7 @@ font-size:0.9rem;
     }
 
     .fixed-menu a:hover {
-      background-color: yellow;
+      background-color: #fff;
     }
 .mw { color: blue;}
 .bom { color:#088A08;}
