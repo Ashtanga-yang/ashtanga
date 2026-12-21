@@ -278,14 +278,14 @@ html {
       display: flex;
 border-top: 2px solid #000;
       justify-content: space-around;
-      background-color: #4A3F35;
+      background-color: #2A2825;
     }
 
     .fixed-menu a {
 	    font-family:"Song Myung",serif;
             font-weight: 500;
 font-size:0.9rem;
-      color: #000;
+      color: #fff;
       padding: 12px;
       text-decoration: none;
       flex: 1;
