@@ -271,7 +271,6 @@ html {
 
     /* 고정된 하단 메뉴 */
     .fixed-menu {
-color: blue;
       position: fixed;
       bottom: 0;
       left: 0;
@@ -279,7 +278,7 @@ color: blue;
       display: flex;
 border-top: 2px solid #000;
       justify-content: space-around;
-      background-color: yellow;
+      background-color: #ffff00;
     }
 
     .fixed-menu a {
